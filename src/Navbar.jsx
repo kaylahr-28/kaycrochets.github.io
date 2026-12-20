@@ -1,6 +1,4 @@
 import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
 import blootLogo from './assets/bloot.svg'
 import './App.css'
 
@@ -24,7 +22,7 @@ function Navbar() {
             <a href="" target="_blank">
                 Contact
             </a>
-            <a href="" target="_blank">
+            <a href="assets/Rouzier_Kaylah_Resume.pdf" target="_blank">
                 Resume
             </a>
         </section>

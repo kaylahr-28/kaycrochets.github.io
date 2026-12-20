@@ -1,70 +1,117 @@
 section {
   z-index: 2;
 }
-#navbar { 
+
+#navbar {
   position: fixed;
-   box-sizing: border-box;
+  box-sizing: border-box;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
   padding: 1rem 2rem;
-    width: 100vw; 
-   margin: 0 auto;
+  width: 100vw;
+  margin: 0 auto;
 
-    /*  background-color: #aca885;
+  /*  background-color: #aca885;
     margin-top: -80px;
     margin-left: 7px;
     padding: 0;
     transform: translateX(-8px);
     box-shadow: 0px 3px 8px rgba(0, 0, 0, .5);
 */
-    z-index: 5;
+  z-index: 5;
 
 
 
   .logo {
-  transform: scale(.75);
+    transform: scale(.75);
   }
 
-  a{
+  a {
     text-decoration: none;
     color: var(--lavender);
-   transition: all 0.5s ease-out;
+    transition: all 0.5s ease-out;
   }
-  a:hover{
+
+  a:hover {
     color: var(--light-beige);
     text-decoration: underline;
   }
 }
 
 
-#intro-text{
+#intro-text {
   font: var(--body-text);
 }
 
-.cloud{
+.cloud {
   position: fixed;
   z-index: 0;
 }
 
-#cloud-1{
+#cloud-1 {
   transform: translateX(-40%) translateY(200px);
 }
 
-#cloud-2{
+#cloud-2 {
   transform: translateX(110%) translateY(400px);
 }
 
-#center{
-  height:100svh;
-    display: flex;
+#center {
+  height: 100svh;
+  display: flex;
   flex-direction: column;
   gap: 25px;
-    padding:0 2rem;
+  padding: 0 2rem;
   place-content: center;
   place-items: center;
 }
+
+.skills {
+  display: inline-block;
+  padding: 0;
+  white-space: hidden;
+  overflow: hidden;
+  animation: moveText 20s linear infinite;
+
+  li {
+    background-color: var(--dark-blue);
+    color: var(--light-beige);
+    margin: 0;
+    margin-right: .5em;
+    display: inline-block;
+    padding: .3em .4em;
+    border-radius: 25px;
+    border: 2px solid var(--light-beige)
+  }
+}
+
+#skilldiv {
+  white-space: nowrap;
+  overflow: hidden;
+
+}
+
+#allprojects {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.project {
+  text-decoration: none;
+    background-color: var(--dark-blue);
+    padding: 2em;
+    margin: 1em;
+    border: #e1ca96;
+    border-radius: 10px;
+    box-shadow: 3px 3px#434a42;
+    max-width: 400px;
+
+}
+
+
 /* 
 
 .counter {

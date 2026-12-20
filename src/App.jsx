@@ -7,14 +7,15 @@ import cloud2 from './assets/clouds_2.png'
 
 import './App.css'
 import Navbar from './Navbar'
+import Project from './Project'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-      <Navbar />       
-       <img src={cloud1} id='cloud-1' className="cloud" alt="cloud bg" />
+      <Navbar />
+      <img src={cloud1} id='cloud-1' className="cloud" alt="cloud bg" />
       <img src={cloud2} id='cloud-2' className="cloud" alt="cloud bg" />
       <section id="center">
 
@@ -24,13 +25,143 @@ function App() {
             I am an aspiring interactive designer based in New York City.
             I enjoy problem-solving and using my creativity for a good cause.</h2>
         </div>
-    
+
       </section>
-      <section>
-        <h1>Skills</h1>
+      <section id="skill">
+        <h3>Skills</h3>
+        <div id="skilldiv">
+          <ul class="skills">
+            <li>Visual Studio Code</li>
+            <li>Figma</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Flutter</li>
+            <li>React</li>
+            <li>Photoshop</li>
+            <li>Illustrator</li>
+            <li>Premiere Pro</li>
+            <li>Aseprite</li>
+            <li>Axure</li>
+            <li>p5.js library</li>
+            <li>C#</li>
+          </ul>
+          <ul class="skills">
+            <li>Visual Studio Code</li>
+            <li>Figma</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Flutter</li>
+            <li>React</li>
+            <li>Photoshop</li>
+            <li>Illustrator</li>
+            <li>Premiere Pro</li>
+            <li>Aseprite</li>
+            <li>Axure</li>
+            <li>p5.js library</li>
+            <li>C#</li>
+          </ul>
+          <ul class="skills">
+            <li>Visual Studio Code</li>
+            <li>Figma</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Flutter</li>
+            <li>React</li>
+            <li>Photoshop</li>
+            <li>Illustrator</li>
+            <li>Premiere Pro</li>
+            <li>Aseprite</li>
+            <li>Axure</li>
+            <li>p5.js library</li>
+            <li>C#</li>
+          </ul>
+        </div>
       </section>
 
-{/* 
+      <section id="projects">
+        <h3>Projects</h3>
+        <p>Click on one of my projects to learn more!</p>
+        <div id="allprojects">
+         
+          <Project
+            img="/media/mycoursesta/hifihome.png"
+            title="MyCourses TA Workflow"
+            date="April 2026"
+            skills={<ul><li>Figma</li>
+              <li>Axure</li></ul>} />
+          <a href="projects/blootmaker.html">
+            <div class="project">
+              <img src="media/blootmaker/customizepg.png" />
+              <h3>Bloot Maker</h3>
+              <h4>December 2025</h4>
+              <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </div>
+          </a>
+
+          <a href="projects/kaycrochets.html">
+            <div class="project">
+              <img src="media/kaycrochets/kaycrochetsmain.png" />
+              <h3>KayCrochets</h3>
+              <h4>October 2025</h4>
+              <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+            </div>
+          </a>
+
+          <a href="projects/musicposter.html">
+            <div class="project">
+              <img src="media/musicposters/illitposter.png" />
+              <h3>Music Posters</h3>
+              <h4>May 2025 (Ongoing)</h4>
+              <ul>
+                <li>Photoshop</li>
+                <li>Illustrator</li>
+              </ul>
+            </div>
+          </a>
+          <a href="projects/wic.html">
+            <div class="project">
+              <img src="media/wic/wicaroundtheworld.png" />
+              <h3>Women in Computing Around the World</h3>
+              <h4>March 2025</h4>
+              <ul>
+                <li>Figma</li>
+                <li>HTML</li>
+                <li>CSS</li>
+
+              </ul>
+            </div>
+          </a>
+
+
+
+          <a href="projects/novafilmteam.html">
+            <div class="project">
+              <img src="media/novafilm/prettyboy-grp.png" />
+              <h3>NOVA Dance Crew (Film Team)</h3>
+              <h4>August 2024 (Ongoing)</h4>
+              <ul>
+                <li>Photoshop</li>
+                <li>Premiere Pro</li>
+                <li>Illustrator</li>
+              </ul>
+            </div>
+          </a>
+
+
+        </div>
+      </section>
+
+      {/* 
       <section id="next-steps">
         <div id="docs">
           <svg className="icon" role="presentation" aria-hidden="true">
@@ -112,7 +243,7 @@ function App() {
         </div>
       </section> */}
 
-   
+
     </>
   )
 }
