@@ -40,6 +40,7 @@ function Project(props) {
                 <h3>{props.title}</h3>
                 <h4>{props.date}</h4>
                 {props.skills}
+                {props.oneliner}
                 <h3>The Process</h3>
                 {props.desc}                    
                 </div>

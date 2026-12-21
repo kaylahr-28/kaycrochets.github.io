@@ -107,7 +107,9 @@ function App() {
             title="MyCourses TA Workflow"
             date="April 2026"
             skills={<ul className='proj-skill'><li>Figma</li>
-              <li>Axure</li></ul>} 
+              <li>Axure</li></ul>}
+              oneliner={  <p>This hi-fi prototype proposes an updated user flow of the MyCourses Teaching Assistant view.
+            </p>} 
               desc={<>  <p> As a Teaching Assistant during my sophomore year, I have experienced frustrations with the design and layout
             of MyCourses' TA view. Its inaccurate grouping of assignments on the Home page and overwhelming Submissions
             page made it difficult to effectively locate submissions I needed to grade. To see if this was a common
@@ -132,20 +134,20 @@ function App() {
             date="December 2025"
             skills={<ul className='proj-skill'><li>HTML</li>
               <li>CSS</li><li>Javascript</li></ul>} 
-              desc={<>  <p> As a Teaching Assistant during my sophomore year, I have experienced frustrations with the design and layout
-            of MyCourses' TA view. Its inaccurate grouping of assignments on the Home page and overwhelming Submissions
-            page made it difficult to effectively locate submissions I needed to grade. To see if this was a common
-            issue, I collected data from other TAs on their experiences with MyCourses. They all shared similar
-            anecdotes, finding a common ground in their issues with TA assignments being wrongly labelled as "Overdue".
-            So, I sought to address this problem by improving the taxonomy of the Home page and simplifying the
-            navigation of the Submissions page. </p>
-        <p>My initial sketch compares the current MyCourses view and my proposed view. I used this as a baseline for my
-            Figma lo-fi prototype,
-            focusing on separation of information and navigation to the appropriate pages. After receiving feedback from
-            five student TAs, I expanded upon my lo-fi prototype to create a hi-fi version in Axure. I implemented a
-            responsive filter feature on the Submissions page and a responsive rubric on the Feedback page to further
-            simulate the experience of locating and grading an assignment.
-        </p></>}
+              oneliner={ <p>This website displays an avatar creator experience based on an original character named Bloot.
+            </p>}
+              desc={    <p> For this solo class project, I decided to build upon a character I created my freshman year named Bloot. I
+            aimed to create a fun and lighthearted interactive experience. I began by sketching out pages of the site
+            such as the customization and completed character pages. I determined various characteristics of Bloot that
+            I could use in this experience. I then coded in the bare bones of the website using JavaScript and HTML to
+            implement DOM interactions and page navigation. I created sprites of Bloot's physical features using
+            Aseprite and coded in those assets' display controls based on DOM user input. Then, I introduced a feature
+            that saves the user's created characters to the home page. This was meant to give further meaning to the
+            user's creations post-completion, rather than discarding any of the characters they worked on. After
+            refining the layout of each page, I then determined a color palette and font choice to match the fun
+            experience I hoped to convey. Finally, I included a button to play background music throughout the user's
+            experience using the site, as well as sound effects activated by button clicks.
+        </p>}
         />
           
 

@@ -1,3 +1,59 @@
+
+@keyframes moveText {
+    0% {
+        transform: translate3d(0, 0, 0);
+    }
+
+    100% {
+        transform: translate3d(-100%, 0, 0);
+    }
+
+}
+
+@keyframes cloudLeft {
+    0% {
+        transform: translateX(-50px) ;
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+@keyframes cloudRight {
+    0% {
+        transform: translateX(50px);
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 100%;
+    }
+}
+
 section {
   z-index: 2;
 }
@@ -47,11 +103,20 @@ section {
 }
 
 #cloud-1 {
-  transform: translateX(-40%) translateY(200px);
+  left:-250px;
+  top:150px;
+   animation: cloudLeft 2.5s ease-out, fadeIn 2s ease-out, float 7s ease-in-out infinite;
+    animation-composition: add; 
+   animation-fill-mode: backwards;
 }
 
 #cloud-2 {
-  transform: translateX(110%) translateY(400px);
+  right: -250px;
+  top: 450px;
+     animation: cloudRight 2.5s ease-out, fadeIn 2s ease-out, float 7s ease-in-out infinite;
+    animation-delay: 1s;
+     animation-composition: add;
+    animation-fill-mode: backwards;
 }
 
 #center {
@@ -62,6 +127,10 @@ section {
   padding: 0 2rem;
   place-content: center;
   place-items: center;
+
+       animation:fadeIn 2s ease-out;
+    animation-delay: 2s;
+    animation-fill-mode: backwards;
 }
 
 .skills {
@@ -93,8 +162,8 @@ margin-bottom: 12rem;
   padding: 0;
 }
 
-.skills li:nth-child(even),
-.proj-skill li {
+.skills li:nth-child(even)
+ {
   background-color: var(--purple) !important;
   color: var(--light-beige) !important;
   border-color: var(--dark-blue) !important;
@@ -113,12 +182,13 @@ margin-bottom: 12rem;
 }
 
 .project {
-  background-color: var(--dark-blue);
+background: #474973;
+background: linear-gradient(125deg,rgba(71, 73, 115, 1) 0%, rgba(22, 27, 51, 1) 100%);
+border: 2px solid var(--dark-blue);
   padding: 2em;
   margin: 1em;
-  border: #e1ca96;
   border-radius: 10px;
-  box-shadow: 3px 3px#434a42;
+  
   max-width: 400px;
   transition:  0.5s ease-out;
   h3 {
@@ -134,6 +204,7 @@ margin-bottom: 12rem;
 }
 .project:hover {
     transform: scale(1.02);
+    border-color: var(--light-beige);
 }
 
 .popup-overlay {
@@ -152,8 +223,9 @@ margin-bottom: 12rem;
   width: 80%;
   height: 90%;
   padding: 2rem;
-
-  background-color: var(--dark-blue);
+border: 2px solid var(--dark-blue);
+background: #474973;
+background: linear-gradient(125deg,rgba(71, 73, 115, 1) 0%, rgba(22, 27, 51, 1) 100%);
   overflow-y: scroll;
   display: flex;
   flex-direction: column;
@@ -167,8 +239,8 @@ margin-bottom: 12rem;
 }
 
 .carousel-ul {
-  width: 500px !important;
-  min-height: 400px !important;
+  width: 550px !important;
+  min-height: 450px !important;
   display: flex;
   align-items: center;
   gap: 4vw;
@@ -181,8 +253,8 @@ margin-bottom: 12rem;
   li {
     list-style-type: none;
     padding: 20px;
-    background-color: none !important;
-    border: none !important;
+    background-color: transparent !important;
+    border-color: transparent !important;
   color: none !important;
     flex: 0 0 90%;
     scroll-snap-align: center;
@@ -191,6 +263,7 @@ margin-bottom: 12rem;
 
   img {
     width: 500px;
+    border-radius: 25px;
   }
 }
 
@@ -206,10 +279,11 @@ margin-bottom: 12rem;
   border: 0;
   font-size: 2rem;
   background: none;
-  color: var(--lavender);
+  color: var(--light-beige);
   opacity: 0.7;
   cursor: pointer;
   position: absolute;
+  transition: opacity 0.5s ease-out;
   position-anchor: --my-carousel;
 }
 
@@ -229,13 +303,13 @@ margin-bottom: 12rem;
 
 .carousel-ul::scroll-button(left) {
   content: "◄" / "Previous";
-  left: calc(anchor(left) - 100px);
+  left: calc(anchor(left) - 5%);
   bottom: calc(anchor(bottom) + 190px);
 }
 
 .carousel-ul::scroll-button(right) {
   content: "►" / "Next";
-  right: calc(anchor(right) - 100px);
+  right: calc(anchor(right) - 5%);
   bottom: calc(anchor(bottom) + 190px);
 }
 
