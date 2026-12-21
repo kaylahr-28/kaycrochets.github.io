@@ -1,13 +1,27 @@
 import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
 import cloud1 from './assets/clouds_1.png'
 import cloud2 from './assets/clouds_2.png'
-
 import './App.css'
 import Navbar from './Navbar'
 import Project from './Project'
+
+import hifihome from './assets/mycoursesta/hifihome.png'
+import customizepg from './assets/blootmaker/customizepg.png'
+import kaycrochetsmain from "./assets/kaycrochets/kaycrochetsmain.png"
+import illitposter from "./assets/musicposters/illitposter.png"
+import wicaroundtheworld from "./assets/wic/wicaroundtheworld.png"
+import prettyboygrp from "./assets/novafilm/prettyboy-grp.png"
+
+import initialsketchmycta from "./assets/mycoursesta/initialsketchmycta.png"
+import lofimycta from "./assets/mycoursesta/lofimycta.png"
+import hifihomemycta from "./assets/mycoursesta/hifihomemycta.png"
+import hifisubmissionsmycta from "./assets/mycoursesta/hifisubmissionsmycta.png"
+import hififeedbackmycta from "./assets/mycoursesta/hififeedbackmycta.png"
+
+import blootmakersketch from './assets/blootmaker/blootmakersketch.png'
+import completepg from './assets/blootmaker/completepg.png'
+import homebloots from './assets/blootmaker/homebloots.png'
+import startpg from './assets/blootmaker/startpg.png'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -30,7 +44,7 @@ function App() {
       <section id="skill">
         <h3>Skills</h3>
         <div id="skilldiv">
-          <ul class="skills">
+          <ul className="skills">
             <li>Visual Studio Code</li>
             <li>Figma</li>
             <li>HTML</li>
@@ -46,7 +60,7 @@ function App() {
             <li>p5.js library</li>
             <li>C#</li>
           </ul>
-          <ul class="skills">
+          <ul className="skills">
             <li>Visual Studio Code</li>
             <li>Figma</li>
             <li>HTML</li>
@@ -62,7 +76,7 @@ function App() {
             <li>p5.js library</li>
             <li>C#</li>
           </ul>
-          <ul class="skills">
+          <ul className="skills">
             <li>Visual Studio Code</li>
             <li>Figma</li>
             <li>HTML</li>
@@ -85,29 +99,59 @@ function App() {
         <h3>Projects</h3>
         <p>Click on one of my projects to learn more!</p>
         <div id="allprojects">
-         
+
           <Project
-            img="/media/mycoursesta/hifihome.png"
+          img={hifihome}
+            images={[initialsketchmycta,lofimycta,hifihomemycta,hifisubmissionsmycta,hififeedbackmycta]}
+            alt={["initial planning sketch","figma lo-fi prototype","axure hi-fi home page","hi-fi submissions page","hi-fi feedback page"]}
             title="MyCourses TA Workflow"
             date="April 2026"
-            skills={<ul><li>Figma</li>
-              <li>Axure</li></ul>} />
-          <a href="projects/blootmaker.html">
-            <div class="project">
-              <img src="media/blootmaker/customizepg.png" />
-              <h3>Bloot Maker</h3>
-              <h4>December 2025</h4>
-              <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-              </ul>
-            </div>
-          </a>
+            skills={<ul className='proj-skill'><li>Figma</li>
+              <li>Axure</li></ul>} 
+              desc={<>  <p> As a Teaching Assistant during my sophomore year, I have experienced frustrations with the design and layout
+            of MyCourses' TA view. Its inaccurate grouping of assignments on the Home page and overwhelming Submissions
+            page made it difficult to effectively locate submissions I needed to grade. To see if this was a common
+            issue, I collected data from other TAs on their experiences with MyCourses. They all shared similar
+            anecdotes, finding a common ground in their issues with TA assignments being wrongly labelled as "Overdue".
+            So, I sought to address this problem by improving the taxonomy of the Home page and simplifying the
+            navigation of the Submissions page. </p>
+        <p>My initial sketch compares the current MyCourses view and my proposed view. I used this as a baseline for my
+            Figma lo-fi prototype,
+            focusing on separation of information and navigation to the appropriate pages. After receiving feedback from
+            five student TAs, I expanded upon my lo-fi prototype to create a hi-fi version in Axure. I implemented a
+            responsive filter feature on the Submissions page and a responsive rubric on the Feedback page to further
+            simulate the experience of locating and grading an assignment.
+        </p></>}
+        />
+
+<Project
+          img={customizepg}
+            images={[startpg,customizepg,completepg,homebloots,blootmakersketch]}
+            alt={["initial planning sketch","figma lo-fi prototype","axure hi-fi home page","hi-fi submissions page","hi-fi feedback page"]}
+            title="Bloot Maker"
+            date="December 2025"
+            skills={<ul className='proj-skill'><li>HTML</li>
+              <li>CSS</li><li>Javascript</li></ul>} 
+              desc={<>  <p> As a Teaching Assistant during my sophomore year, I have experienced frustrations with the design and layout
+            of MyCourses' TA view. Its inaccurate grouping of assignments on the Home page and overwhelming Submissions
+            page made it difficult to effectively locate submissions I needed to grade. To see if this was a common
+            issue, I collected data from other TAs on their experiences with MyCourses. They all shared similar
+            anecdotes, finding a common ground in their issues with TA assignments being wrongly labelled as "Overdue".
+            So, I sought to address this problem by improving the taxonomy of the Home page and simplifying the
+            navigation of the Submissions page. </p>
+        <p>My initial sketch compares the current MyCourses view and my proposed view. I used this as a baseline for my
+            Figma lo-fi prototype,
+            focusing on separation of information and navigation to the appropriate pages. After receiving feedback from
+            five student TAs, I expanded upon my lo-fi prototype to create a hi-fi version in Axure. I implemented a
+            responsive filter feature on the Submissions page and a responsive rubric on the Feedback page to further
+            simulate the experience of locating and grading an assignment.
+        </p></>}
+        />
+          
 
           <a href="projects/kaycrochets.html">
-            <div class="project">
-              <img src="media/kaycrochets/kaycrochetsmain.png" />
+            <div className="project">
+              <img src={kaycrochetsmain} />
               <h3>KayCrochets</h3>
               <h4>October 2025</h4>
               <ul>
@@ -118,8 +162,8 @@ function App() {
           </a>
 
           <a href="projects/musicposter.html">
-            <div class="project">
-              <img src="media/musicposters/illitposter.png" />
+            <div className="project">
+              <img src={illitposter} />
               <h3>Music Posters</h3>
               <h4>May 2025 (Ongoing)</h4>
               <ul>
@@ -129,8 +173,8 @@ function App() {
             </div>
           </a>
           <a href="projects/wic.html">
-            <div class="project">
-              <img src="media/wic/wicaroundtheworld.png" />
+            <div className="project">
+              <img src={wicaroundtheworld} />
               <h3>Women in Computing Around the World</h3>
               <h4>March 2025</h4>
               <ul>
@@ -145,8 +189,8 @@ function App() {
 
 
           <a href="projects/novafilmteam.html">
-            <div class="project">
-              <img src="media/novafilm/prettyboy-grp.png" />
+            <div className="project">
+              <img src={prettyboygrp} />
               <h3>NOVA Dance Crew (Film Team)</h3>
               <h4>August 2024 (Ongoing)</h4>
               <ul>
@@ -159,6 +203,9 @@ function App() {
 
 
         </div>
+      </section>
+      <section id="contact">
+        <h1>Contact Me!</h1>
       </section>
 
       {/* 
