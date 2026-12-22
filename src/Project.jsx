@@ -23,8 +23,8 @@ function Project(props) {
     return (
         <div>
             <button className="project" onClick={() => setIsOpen(true)}>
-                <img src={props.img} />
-                <h3>{props.title}</h3>
+                <img className='x-icon'src={props.img} />
+                <h3 class='proj-prev-title'>{props.title}</h3>
                 <h4>{props.date}</h4>
                 {props.skills}
             </button>
@@ -46,7 +46,6 @@ function Project(props) {
                 </div>
             </dialog>
         </div>
-
     )
 }
 

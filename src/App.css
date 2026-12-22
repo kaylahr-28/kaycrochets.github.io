@@ -1,57 +1,70 @@
-
 @keyframes moveText {
-    0% {
-        transform: translate3d(0, 0, 0);
-    }
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
 
-    100% {
-        transform: translate3d(-100%, 0, 0);
-    }
+  100% {
+    transform: translate3d(-100%, 0, 0);
+  }
 
 }
 
 @keyframes cloudLeft {
-    0% {
-        transform: translateX(-50px) ;
-    }
+  0% {
+    transform: translateX(-50px);
+  }
 
-    100% {
-        transform: translateX(0px);
-    }
+  100% {
+    transform: translateX(0px);
+  }
 }
 
 @keyframes cloudRight {
-    0% {
-        transform: translateX(50px);
-    }
+  0% {
+    transform: translateX(50px);
+  }
 
-    100% {
-        transform: translateX(0px);
-    }
+  100% {
+    transform: translateX(0px);
+  }
 }
 
 @keyframes float {
-    0% {
-        transform: translateY(0px);
-    }
+  0% {
+    transform: translateY(0px);
+  }
 
-    50% {
-        transform: translateY(-8px);
-    }
+  50% {
+    transform: translateY(-8px);
+  }
 
-    100% {
-        transform: translateY(0px);
-    }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes bounce {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(28px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
 }
 
 @keyframes fadeIn {
-    0% {
-        opacity: 0;
-    }
+  0% {
+    opacity: 0;
+  }
 
-    100% {
-        opacity: 100%;
-    }
+  100% {
+    opacity: 100%;
+  }
 }
 
 section {
@@ -88,7 +101,7 @@ section {
 }
 
 #skill,
-#projects{
+#projects {
   scroll-margin-top: 5rem;
 
 }
@@ -103,20 +116,31 @@ section {
 }
 
 #cloud-1 {
-  left:-250px;
-  top:150px;
-   animation: cloudLeft 2.5s ease-out, fadeIn 2s ease-out, float 7s ease-in-out infinite;
-    animation-composition: add; 
-   animation-fill-mode: backwards;
+  left: -250px;
+  top: 150px;
+  animation: cloudLeft 2.5s ease-out, float 7s ease-in-out infinite;
+  animation-composition: add;
+  animation-fill-mode: backwards;
+}
+
+#div-cloud-1 {
+  animation: fadeIn 2s ease-out;
 }
 
 #cloud-2 {
   right: -250px;
   top: 450px;
-     animation: cloudRight 2.5s ease-out, fadeIn 2s ease-out, float 7s ease-in-out infinite;
-    animation-delay: 1s;
-     animation-composition: add;
-    animation-fill-mode: backwards;
+  animation: cloudRight 2.5s ease-out, float 7s ease-in-out infinite;
+  animation-delay: 1s;
+  animation-composition: add;
+  animation-fill-mode: backwards;
+}
+
+#div-cloud-2 {
+  animation: fadeIn 2s ease-out;
+  animation-delay: 1s;
+  animation-fill-mode: backwards;
+
 }
 
 #center {
@@ -128,9 +152,26 @@ section {
   place-content: center;
   place-items: center;
 
-       animation:fadeIn 2s ease-out;
-    animation-delay: 2s;
-    animation-fill-mode: backwards;
+  animation: fadeIn 2s ease-out;
+  animation-delay: 2s;
+  animation-fill-mode: backwards;
+}
+
+#scroll-div{
+    animation: bounce 4s ease-in-out infinite;
+  animation-delay: 4s;
+  animation-fill-mode: backwards;
+
+  h3,img{
+        animation: fadeIn 2s ease-out;
+  animation-delay: 4s;
+  animation-fill-mode: backwards;
+  }
+
+  h3{
+    margin-top:4rem;
+    font-size:30px;
+  }
 }
 
 .skills {
@@ -139,12 +180,12 @@ section {
   white-space: hidden;
   overflow: hidden;
   animation: moveText 20s linear infinite;
-margin-bottom: 12rem;
+  margin-bottom: 12rem;
 
 }
 
 .skills li,
-#allprojects li {
+#allprojects li,#links li {
   background-color: var(--dark-blue);
   font-size: 20px;
   font-family: var(--body-text);
@@ -158,12 +199,11 @@ margin-bottom: 12rem;
   border: 2px solid var(--light-beige)
 }
 
-.proj-skill{
+.proj-skill {
   padding: 0;
 }
 
-.skills li:nth-child(even)
- {
+.skills li:nth-child(even),#links li {
   background-color: var(--purple) !important;
   color: var(--light-beige) !important;
   border-color: var(--dark-blue) !important;
@@ -182,15 +222,16 @@ margin-bottom: 12rem;
 }
 
 .project {
-background: #474973;
-background: linear-gradient(125deg,rgba(71, 73, 115, 1) 0%, rgba(22, 27, 51, 1) 100%);
-border: 2px solid var(--dark-blue);
+  background: #474973;
+  background: linear-gradient(125deg, rgba(71, 73, 115, 1) 0%, rgba(22, 27, 51, 1) 100%);
+  border: 2px solid var(--dark-blue);
   padding: 2em;
   margin: 1em;
   border-radius: 10px;
-  
+
   max-width: 400px;
-  transition:  0.5s ease-out;
+  transition: 0.5s ease-out;
+
   h3 {
     font-size: 36px;
 
@@ -202,9 +243,14 @@ border: 2px solid var(--dark-blue);
   justify-self: center;
   border-radius: 15px;
 }
+
+.proj-prev-title{
+  margin-top: 2rem;
+}
 .project:hover {
-    transform: scale(1.02);
-    border-color: var(--light-beige);
+  transform: scale(1.02);
+  border-color: var(--light-beige);
+  cursor: pointer;
 }
 
 .popup-overlay {
@@ -223,9 +269,9 @@ border: 2px solid var(--dark-blue);
   width: 80%;
   height: 90%;
   padding: 2rem;
-border: 2px solid var(--dark-blue);
-background: #474973;
-background: linear-gradient(125deg,rgba(71, 73, 115, 1) 0%, rgba(22, 27, 51, 1) 100%);
+  border: 2px solid var(--dark-blue);
+  background: #474973;
+  background: linear-gradient(125deg, rgba(71, 73, 115, 1) 0%, rgba(22, 27, 51, 1) 100%);
   overflow-y: scroll;
   display: flex;
   flex-direction: column;
@@ -255,7 +301,7 @@ background: linear-gradient(125deg,rgba(71, 73, 115, 1) 0%, rgba(22, 27, 51, 1) 
     padding: 20px;
     background-color: transparent !important;
     border-color: transparent !important;
-  color: none !important;
+    color: none !important;
     flex: 0 0 90%;
     scroll-snap-align: center;
 
@@ -275,6 +321,10 @@ background: linear-gradient(125deg,rgba(71, 73, 115, 1) 0%, rgba(22, 27, 51, 1) 
 
 }
 
+.x-icon:hover{
+cursor:pointer !important;
+}
+
 .carousel-ul::scroll-button(*) {
   border: 0;
   font-size: 2rem;
@@ -290,6 +340,10 @@ background: linear-gradient(125deg,rgba(71, 73, 115, 1) 0%, rgba(22, 27, 51, 1) 
 .carousel-ul::scroll-button(*):hover,
 .carousel-ul::scroll-button(*):focus {
   opacity: 1;
+}
+
+.carousel-ul::scroll-button(*):hover {
+  transform: scale(1.05);
 }
 
 .carousel-ul::scroll-button(*):active {
@@ -311,6 +365,30 @@ background: linear-gradient(125deg,rgba(71, 73, 115, 1) 0%, rgba(22, 27, 51, 1) 
   content: "►" / "Next";
   right: calc(anchor(right) - 5%);
   bottom: calc(anchor(bottom) + 190px);
+}
+
+#contact{
+background: #F1DAC4;
+background: linear-gradient(125deg,rgba(241, 218, 196, 1) 0%, rgba(166, 156, 172, 1) 100%);
+margin-top:10rem;
+box-shadow:0 -10px 30px #474973;
+  height:300px;
+  h1{
+    margin:3rem;
+    margin-top: 6rem;
+    color:var(--dark-blue);
+  }
+  a{
+    text-decoration: none;
+    color:var(--light-beige);
+  }
+li{
+  transition: all 0.5s ease-out;
+}
+  li:hover{
+transform: scale(1.05);
+cursor: pointer;
+  }
 }
 
 
