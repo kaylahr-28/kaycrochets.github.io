@@ -40,6 +40,15 @@ import popthumbnail from "./assets/novafilm/pop-thumbnail.png"
 import agassythumbnail from "./assets/novafilm/agassy-thumbnail.png"
 import lovedivethumbnail from "./assets/novafilm/lovedive-thumbnail.png"
 
+import blootlife from './assets/blootlife/blootlifethumb.png'
+import blootlifefigma from './assets/blootlife/blootlifefigma.png'
+import launchhomeshop from './assets/blootlife/launchhomeshop.png'
+import gamepg from './assets/blootlife/gamepg.png'
+import itemequip from './assets/blootlife/itemequip.png'
+import homeloadassets from './assets/blootlife/homeloadassets.png'
+import shopassets from './assets/blootlife/shopassets.png'
+import gameassets from './assets/blootlife/gameassets.png'
+
 
 function App() {
   const [count, setCount] = useState(0)
@@ -125,6 +134,30 @@ function App() {
         <p>Click on one of my projects to learn more!</p>
         <div id="allprojects">
 
+
+          <Project
+            img={blootlife}
+            images={[blootlifefigma, launchhomeshop, gamepg, itemequip, homeloadassets, shopassets, gameassets]}
+            alt={["figma sketch", "launch, home, and shop pages", "game page", "home/shop page after equipping an item", "home page assets","shop page assets","game page assets"]}
+            title="Bloot Life"
+            date="Nov - Dec 2026"
+            skills={<ul className='proj-skill'><li>Flutter</li>
+              <li>Dart</li><li>C#</li><li>Aseprite</li></ul>}
+            oneliner={<p>I developed a pet-simulator game for Android and iOS, featuring custom assets, background music, a game feature, and data persistence throughout reloads and restarts.
+              Created in IGME 340: Multi-platform Media App Development.
+            </p>}
+            desc={<><p> I brainstormed this app concept with inspiration from my original character, Bloot. I wanted to combine it with a typical grow-your-own-pet app.
+              I created a basic prototype in Figma to gather my ideas and play around with various colors and layouts. Using Flutter, Dart, and C#, I created a Flutter project and began building the
+              general layout of the app. The primary packages I used were the Flame game and shared preferences packages. With Flame game, Flutter's own game engine, I was able to transform one of my
+              app pages into a minigame that allows the user to earn coins to be used in the shop. In this minigame, asteroids fly across the screen and the user must drag their Bloot to avoid them, while
+              also collecting coins. The shared preferences package was used in order to save data whenever it changed. When the app is reloaded or restarted, the data persists and still applies both visually
+              and within the code. Another large component of this app is the custom assets. I created all of the assets for the game using Aseprite. When deciding what kinds of backgrounds and shop items to include in-game,
+                I prioritized the "galaxy" concept I associated with Bloot. Importantly, I wanted the app to have a playful feel, so I kept that in mind when making choices on my styling.
+              </p>
+              </>}
+          />
+
+
           <Project
             img={hifihome}
             images={[initialsketchmycta, lofimycta, hifihomemycta, hifisubmissionsmycta, hififeedbackmycta]}
@@ -200,7 +233,7 @@ function App() {
             img={illitposter}
             images={[illitposter, p1hposter, katseyeposter, beaposter, andteamposter]}
             alt={["'jellyous' by ILLIT inspired poster", "'DUH!' by P1Harmony inspired poster", "'Gnarly' by Katseye inspired poster'", "'Beaches' by Beabadoobee inspired poster'", "'Go In Blind' by &Team inspired poster"]}
-            title="Music Poster"
+            title="Music Posters"
             date="May 2025 (Ongoing)"
             skills={<ul className='proj-skill'><li>Photoshop</li>
               <li>Illustrator</li></ul>}
@@ -225,41 +258,41 @@ function App() {
             skills={<ul className='proj-skill'><li>Figma</li>
               <li>HTML</li><li>CSS</li></ul>}
             oneliner={<p>This website prototype highlights various women from around the world who have contributed to the
-                field of computing. Created and presented at RIT’s first annual Women, Gender and Sexuality Studies
-                Symposium, this group project features an interactive map that takes users to the profiles of various
-                notable women from the country selected.
+              field of computing. Created and presented at RIT’s first annual Women, Gender and Sexuality Studies
+              Symposium, this group project features an interactive map that takes users to the profiles of various
+              notable women from the country selected.
             </p>}
             desc={<><p> For this project, my two groupmates and I used Figma to design our prototype’s layout. Our project’s
-            purpose was to educate others about women who have made an impact on the field of computing in an
-            engaging way. We began by finding a color palette that would appropriately convey our goal. Then, we
-            did research on different countries and their percentages of women who pursue computer science
-            degrees in college. From there, we searched for specific women from
-            these countries that have engaged in the world of computing in impactful ways. We created a template
-            for the biography pages and applied it for all the women we researched. The main feature of our
-            prototype is a world map that, when hovered over at designated countries, reveals the country name.
-            When clicked, the user is led to a biography page on a woman in computing from that country.
-            Throughout this project, I learned how to effectively engage an audience using UI
-            features.</p>
-        <p>In December 2025, I built upon this prototype and developed it into a website. </p></>}
+              purpose was to educate others about women who have made an impact on the field of computing in an
+              engaging way. We began by finding a color palette that would appropriately convey our goal. Then, we
+              did research on different countries and their percentages of women who pursue computer science
+              degrees in college. From there, we searched for specific women from
+              these countries that have engaged in the world of computing in impactful ways. We created a template
+              for the biography pages and applied it for all the women we researched. The main feature of our
+              prototype is a world map that, when hovered over at designated countries, reveals the country name.
+              When clicked, the user is led to a biography page on a woman in computing from that country.
+              Throughout this project, I learned how to effectively engage an audience using UI
+              features.</p>
+              <p>In December 2025, I built upon this prototype and developed it into a website. </p></>}
           />
 
- <Project
+          <Project
             img={prettyboygrp}
             images={[prettyboygrp, prettyboysolo, popthumbnail, agassythumbnail, lovedivethumbnail]}
-            alt={["'jellyous' by ILLIT inspired poster", "'DUH!' by P1Harmony inspired poster", "'Gnarly' by Katseye inspired poster'", "'Beaches' by Beabadoobee inspired poster'", "'Go In Blind' by &Team inspired poster"]}
+            alt={["Group concept photo for 'Pretty Boy' by P1Harmony film cover", "Solo concept photo for 'Pretty Boy' by P1Harmony film cover", "Thumbnail and video link to 'POP!' by NAYEON film cover", "Thumbnail and video link to 'AGASSY' by SOOJIN film cover","Thumbnail and video link to 'LOVE DIVE' by IVE film cover"]}
             title="NOVA Dance Crew (Film Team)"
             date="August 2024 (Ongoing)"
             skills={<ul className='proj-skill'><li>Photoshop</li>
               <li>Illustrator</li></ul>}
             oneliner={<p>I am the Film Team lead for RIT's NOVA Dance Crew, involved in planning, filming, and promoting the club.
             </p>}
-            desc={ <p> As a fan of both dance and K-Pop, I joined NOVA Dance Crew my freshman year to further pursue my interests. Not only am I performer,
-              but I am also a member of the club's E-Board subsection, Film Team. I help film bi-weekly workshops and create thumbnails to be posted on Youtube. 
+            desc={<p> As a fan of both dance and K-Pop, I joined NOVA Dance Crew my freshman year to further pursue my interests. Not only am I a performer,
+              but I am also a member of the club's E-Board subsection, Film Team. I help film bi-weekly workshops and create thumbnails to be posted on Youtube.
               Additionally, I help film and plan the logistics and promotion of 1-2 film covers per semester. As of August 2026, I was promoted to Film Team Lead.
-              I now have the same responsibilities, alongside assigning tasks to other members and facilitating the creation of promotional reels for our club. 
-              I edit these film covers using Premiere Pro and Capcut. I also use Photoshop, Illustrator, and Adobe Express to edit concept photos for film covers 
+              I now have the same responsibilities, alongside assigning tasks to other members and facilitating the creation of promotional reels for our club.
+              I edit these film covers using Premiere Pro and Capcut. I also use Photoshop, Illustrator, and Adobe Express to edit concept photos for film covers
               to be posted on the club's Instagram.
-        </p>}
+            </p>}
           />
 
         </div>
