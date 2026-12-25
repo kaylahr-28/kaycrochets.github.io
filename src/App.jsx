@@ -50,6 +50,8 @@ import shopassets from './assets/blootlife/shopassets.png'
 import gameassets from './assets/blootlife/gameassets.png'
 
 
+
+
 function App() {
   const [count, setCount] = useState(0)
 
@@ -154,6 +156,22 @@ function App() {
               and within the code. Another large component of this app is the custom assets. I created all of the assets for the game using Aseprite. When deciding what kinds of backgrounds and shop items to include in-game,
                 I prioritized the "galaxy" concept I associated with Bloot. Importantly, I wanted the app to have a playful feel, so I kept that in mind when making choices on my styling.
               </p>
+              </>}
+          />
+
+          <Project
+            img={blootlife}
+            images={[blootlifefigma, launchhomeshop, gamepg, itemequip, homeloadassets, shopassets, gameassets]}
+            alt={["figma sketch", "launch, home, and shop pages", "game page", "home/shop page after equipping an item", "home page assets","shop page assets","game page assets"]}
+            title="Harmonize"
+            date="Nov - Dec 2026"
+            skills={<ul className='proj-skill'><li>HTML</li>
+              <li>CSS</li><li>Javascript</li><li>React</li></ul>}
+            oneliner={<p>I created a web application for rating songs using Express.js server architecture and a React.js front-end.
+              Created in IGME 430: Rich Media Web App Development II.
+            </p>}
+            desc={<><p> Inspired by my interest in music, I wanted to create an application for users to share their opinions on songs 
+              and see what others had to say. </p>
               </>}
           />
 
